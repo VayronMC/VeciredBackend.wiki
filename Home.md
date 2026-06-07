@@ -1,2 +1,3 @@
-copia todo de:
-Backend → VeciredBackend/docs/wiki/Home.md
+copia y pega todo lo que está en:
+
+VeciredBackend/docs/wiki/Home.md
